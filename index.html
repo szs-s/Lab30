@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>实验9-表单分组</title>
+    <style>
+        form {
+            width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+        }
+        fieldset {
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        legend {
+            font-weight: bold;
+            color: #2980b9;
+            padding: 0 10px;
+        }
+        .form-item {
+            margin: 10px 0;
+        }
+        label {
+            display: inline-block;
+            width: 100px;
+            color: #333;
+        }
+        input, textarea, select {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 300px;
+        }
+        textarea {
+            height: 80px;
+            resize: none;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <form action="#" method="post">
+        <!-- 1. 基本信息分组 -->
+        <fieldset>
+            <legend>基本信息</legend>
+            <div class="form-item">
+                <label for="name">姓名：</label>
+                <input type="text" id="name" name="name" value="孙宗硕">
+            </div>
+            <div class="form-item">
+                <label for="studentId">学号：</label>
+                <input type="text" id="studentId" name="studentId" placeholder="请输入学号">
+            </div>
+            <div class="form-item">
+                <label for="major">专业：</label>
+                <select id="major" name="major">
+                    <option value="ie" selected>信息工程</option>
+                    <option value="cs">计算机科学与技术</option>
+                    <option value="ee">电子信息工程</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- 2. 专业能力分组 -->
+        <fieldset>
+            <legend>专业能力</legend>
+            <div class="form-item">
+                <label>掌握技能：</label>
+                <input type="checkbox" name="skill" value="html" checked>HTML
+                <input type="checkbox" name="skill" value="css" checked>CSS
+                <input type="checkbox" name="skill" value="js">JavaScript
+            </div>
+            <div class="form-item">
+                <label for="project">项目经验：</label>
+                <textarea id="project" name="project" placeholder="校园风光网页制作">完成了美丽烟台理工校园风光网页制作，实现了九宫格布局、定位和悬停交互效果</textarea>
+            </div>
+        </fieldset>
+
+        <!-- 3. 综合说明分组 -->
+        <fieldset>
+            <legend>综合说明</legend>
+            <div class="form-item">
+                <label for="intro">自我评价：</label>
+                <textarea id="intro" name="intro" placeholder="请介绍一下自己">热爱前端开发，认真完成每一次实验作业，喜欢探索网页交互效果</textarea>
+            </div>
+            <div class="form-item">
+                <label for="hobby">兴趣爱好：</label>
+                <input type="text" id="hobby" name="hobby" placeholder="摄影、编程、运动">
+            </div>
+        </fieldset>
+
+        <div style="text-align: center;">
+            <button type="submit">提交</button>
+            <button type="reset">重置</button>
+        </div>
+    </form>
+</body>
+</html>
